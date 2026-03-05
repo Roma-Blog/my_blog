@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+pythonenv.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Проект
+instance/
+.webassets-cache
+.env
+.flaskenv
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# Тесты
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.coverage.*
+*.cover
+*.py,cover
+.hypothesis/
+
+# Дистрибутивы
+dist/
+build/
+*.egg-info/
+*.egg
+MANIFEST
+
+# Логи
+logs/
+*.log
+*.log.*
+
+# Docker (если используете)
+*.pid
+Dockerfile
+docker-compose*.yml
+.dockerignore
+
+# Временные файлы
+tmp/
+temp/
+*.tmp
+*.temp
